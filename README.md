@@ -37,31 +37,3 @@ All content is plain HTML — open a page and edit the text. Common updates:
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
-
-## Deploy to GitHub Pages
-
-### Option A — `asal40.github.io` (recommended, root domain)
-
-This gives the clean URL `https://asal40.github.io`. It requires a GitHub
-**account or organization** named `asal40`.
-
-1. Create a GitHub account/organization named **`asal40`** (the username must match exactly).
-2. Create a **public** repository named **`asal40.github.io`** under that account.
-3. Push these files to the `main` branch of that repo:
-   ```bash
-   git remote add deploy https://github.com/asal40/asal40.github.io.git
-   git push deploy main
-   ```
-   (or upload the files through the GitHub web UI).
-4. In the repo, go to **Settings → Pages**, set **Source = Deploy from a branch**,
-   **Branch = `main` / root**, and save.
-5. The site goes live at **https://asal40.github.io** within a minute or two.
-
-### Option B — project page (no new account needed)
-
-Push this repo as-is and enable Pages under **Settings → Pages** (Branch `main`, root).
-It will be served at `https://<your-username>.github.io/asal40berkeley/`. All links are
-relative, so it works at either URL with no changes.
-
-> A custom domain (e.g. `asal40.org`) can be added later under Settings → Pages →
-> Custom domain, which creates a `CNAME` file.
